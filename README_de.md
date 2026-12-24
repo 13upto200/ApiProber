@@ -10,7 +10,6 @@
 
 [![CI](https://github.com/dev-bricks/ApiProber/actions/workflows/tests.yml/badge.svg)](https://github.com/dev-bricks/ApiProber/actions/workflows/tests.yml)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
-[![Pytest 108 bestanden, 1 übersprungen](https://img.shields.io/badge/pytest-108_bestanden%2C_1_%C3%BCbersprungen-brightgreen.svg)](https://docs.pytest.org/)
 [![Zero Dependencies](https://img.shields.io/badge/Abh%C3%A4ngigkeiten-keine-success.svg)]()
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-yellow.svg)](LICENSE)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-success.svg)](llms.txt)
@@ -37,7 +36,7 @@ ApiProber ist ein abhängigkeitsfreies Local-First Python-CLI für das ethische,
 | **02. Zielgruppen & Einsatzbereiche** | [Zielgruppen](#sec-02) | [🇬🇧 Target Personas](README.md#sec-02) |
 | **03. Suchanfragen & SEO** | [Suchanfragen & SEO](#sec-03) | [🇬🇧 Search Intent](README.md#sec-03) |
 | **04. Kernfunktionen & Garantien** | [Kernfunktionen](#sec-04) | [🇬🇧 Core Features](README.md#sec-04) |
-| **05. Vergleichsmatrix (10x5)** | [Vergleichsmatrix](#sec-05) | [🇬🇧 Comparative Matrix](README.md#sec-05) |
+| | [Eigenschaften im Überblick](#sec-05) | [Eigenschaften im Überblick](README.md#sec-05) |
 | **06. Systemarchitektur** | [Systemarchitektur](#sec-06) | [🇬🇧 System Topology](README.md#sec-06) |
 | **07. Sequenzablauf** | [Sequenzdiagramm](#sec-07) | [🇬🇧 Sequence Diagram](README.md#sec-07) |
 | **08. Multi-Strategie-Erkennung** | [Erkennungsstrategien](#sec-08) | [🇬🇧 Discovery Strategies](README.md#sec-08) |
@@ -135,20 +134,20 @@ ApiProber ist für gezielte Entwickler- und Engineering-Suchanfragen optimiert:
 ---
 
 <a id="sec-05"></a>
-## 05. 10-Dimensionen-Vergleichsmatrix (5-Way)
+## 05. Eigenschaften im Überblick
 
-| Technische Dimension | ApiProber | Postman / Newman | curl + Bash Scripts | OWASP ZAP / Burp | Swagger Inspector |
-|---|---|---|---|---|---|
-| **1. Keine Abhängigkeiten (Stdlib)** | **Ja (100% Python stdlib)** | Nein (Electron / Node.js) | Teilweise (curl, jq, sed) | Nein (Java-Runtime) | Nein (Browser / SaaS) |
-| **2. Local-First Offline-Persistenz** | **Ja (SQLite-Datenbank)** | Cloud-first / Sync | Manuell (Text-Dumps) | HSQLDB / Session-Dateien | Nur Cloud-Sitzung |
-| **3. Automatische OpenAPI-Erkennung** | **Ja (Priorität 1 Erkennung)** | Manuelle Datei nötig | Eigenes Script nötig | Per Add-on / Spider | Manuelle URL-Eingabe |
-| **4. Multi-Strategie REST-Wordlists** | **Ja (~140 Pfade + Muster)** | Nein (Manuelle Kollektionen) | Eigene Schleifen nötig | Aktives Fuzzing / Spider | Nein |
-| **5. HATEOAS-Link-Crawling** | **Ja (Automatischer Link-Crawler)**| Nein (Manuelles Chaining) | Sehr aufwendiges Script | DOM/HTML-Crawler | Nein |
-| **6. Automatische Schema-Inferenz** | **Ja (Typen & Objektbäume)** | Nein (Manuelle Asserts) | Nein (Manuelle jq-Logik) | Nein | Teilweise (Entwurf) |
-| **7. Ethischer & schonender Standard**| **Ja (robots.txt + 500ms Delay)**| Kein eingebautes Limit | Manuelles `sleep` | Aggressive Scanner | Manuelle Einzelausführung |
-| **8. Schutz von Zugangsdaten** | **Strikte Zensur (Prompt + DB)** | Vault / Env-Variablen | Sichtbar in Shell-History | In Session-Dateien | Browser-Speicher |
-| **9. Markdown- & JSON-Dokumentation** | **Ja (Ein-Befehl-Export)** | Nur Postman-Collection | Eigenes Template nötig | Schwachstellenbericht | Nur OpenAPI-Spezifikation |
-| **10. Null Telemetrie / Egress** | **Ja (100% lokal, kein Egress)** | SaaS-Telemetrie | Ja (Keine Telemetrie) | Update-Prüfungen | SaaS-Analytik |
+| Technische Dimension | ApiProber |
+|---|---|
+| **1. Keine Abhängigkeiten (Stdlib)** | **Ja (100% Python stdlib)** |
+| **2. Local-First Offline-Persistenz** | **Ja (SQLite-Datenbank)** |
+| **3. Automatische OpenAPI-Erkennung** | **Ja (Priorität 1 Erkennung)** |
+| **4. Multi-Strategie REST-Wordlists** | **Ja (~140 Pfade + Muster)** |
+| **5. HATEOAS-Link-Crawling** | **Ja (Automatischer Link-Crawler)**|
+| **6. Automatische Schema-Inferenz** | **Ja (Typen & Objektbäume)** |
+| **7. Ethischer & schonender Standard**| **Ja (robots.txt + 500ms Delay)**|
+| **8. Schutz von Zugangsdaten** | **Strikte Zensur (Prompt + DB)** |
+| **9. Markdown- & JSON-Dokumentation** | **Ja (Ein-Befehl-Export)** |
+| **10. Null Telemetrie / Egress** | **Ja (100% lokal, kein Egress)** |
 
 ---
 
