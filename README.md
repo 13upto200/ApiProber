@@ -10,7 +10,6 @@
 
 [![CI](https://github.com/dev-bricks/ApiProber/actions/workflows/tests.yml/badge.svg)](https://github.com/dev-bricks/ApiProber/actions/workflows/tests.yml)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
-[![Pytest 108 passed, 1 skipped](https://img.shields.io/badge/pytest-108_passed%2C_1_skipped-brightgreen.svg)](https://docs.pytest.org/)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-success.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-success.svg)](llms.txt)
@@ -37,7 +36,7 @@ ApiProber is a zero-dependency, local-first Python CLI for ethical, passive REST
 | **02. Target Personas & Best Fit** | [Target Personas](#sec-02) | [🇩🇪 Zielgruppen](README_de.md#sec-02) |
 | **03. High-Intent Search Queries** | [Search Intent](#sec-03) | [🇩🇪 Suchanfragen & SEO](README_de.md#sec-03) |
 | **04. Core Features & Invariants** | [Core Features](#sec-04) | [🇩🇪 Kernfunktionen & Garantien](README_de.md#sec-04) |
-| **05. Comparative Matrix (10x5)** | [Comparative Matrix](#sec-05) | [🇩🇪 Vergleichsmatrix](README_de.md#sec-05) |
+| | [At a glance](#sec-05) | [At a glance](README_de.md#sec-05) |
 | **06. Architectural Topology** | [System Topology](#sec-06) | [🇩🇪 Systemarchitektur](README_de.md#sec-06) |
 | **07. Probing Sequence Flow** | [Sequence Diagram](#sec-07) | [🇩🇪 Sequenzablauf](README_de.md#sec-07) |
 | **08. Multi-Strategy Discovery Engine** | [Discovery Strategies](#sec-08) | [🇩🇪 Erkennungsstrategien](README_de.md#sec-08) |
@@ -135,20 +134,20 @@ ApiProber is indexed and discoverable for developer and engineering searches:
 ---
 
 <a id="sec-05"></a>
-## 05. 10-Dimension Comparative Matrix (5-Way)
+## 05. At a glance
 
-| Technical Dimension | ApiProber | Postman / Newman | curl + Bash Scripts | OWASP ZAP / Burp | Swagger Inspector |
-|---|---|---|---|---|---|
-| **1. Zero Dependencies (Stdlib Only)** | **Yes (100% Python stdlib)** | No (Electron / Node.js) | Partial (curl, jq, sed) | No (Java runtime) | No (Browser / SaaS) |
-| **2. Local-First Offline Persistence** | **Yes (SQLite DB)** | Cloud-first / Sync | Manual (raw text dumps) | HSQLDB / Session files | Cloud session only |
-| **3. Automated OpenAPI Detection** | **Yes (Priority 1 auto-detect)** | Manual import | Manual scripting | Via add-on / spider | Manual URL input |
-| **4. Multi-Strategy REST Wordlists** | **Yes (~140 paths + patterns)** | No (Manual collections) | Requires custom loops | Active fuzzing / spiders | No |
-| **5. HATEOAS Link Crawling** | **Yes (Automated JSON links)** | No (Manual chaining) | Complex scripting | DOM/HTML crawler | No |
-| **6. Automated Schema Inference** | **Yes (Types & nested objects)** | No (Manual asserts) | No (Manual jq rules) | No | Partial (Draft spec) |
-| **7. Ethical & Rate-Limited Default** | **Yes (robots.txt + 500ms delay)**| No built-in rate limit | Manual `sleep` | Aggressive scanning | Manual single calls |
-| **8. Credential Safety & Redaction** | **Strict (Argv prompt + DB redacted)** | Vault / Env vars | Leaks in shell history | Stored in session | Browser memory |
-| **9. Markdown & JSON Documentation** | **Yes (One-click MD & JSON)** | Collection JSON only | Custom template needed | Vulnerability report | OpenAPI spec only |
-| **10. Zero Telemetry / Egress** | **Yes (100% private, zero egress)**| SaaS telemetry | Yes (No telemetry) | Update checks | SaaS analytics |
+| Technical Dimension | ApiProber |
+|---|---|
+| **1. Zero Dependencies (Stdlib Only)** | **Yes (100% Python stdlib)** |
+| **2. Local-First Offline Persistence** | **Yes (SQLite DB)** |
+| **3. Automated OpenAPI Detection** | **Yes (Priority 1 auto-detect)** |
+| **4. Multi-Strategy REST Wordlists** | **Yes (~140 paths + patterns)** |
+| **5. HATEOAS Link Crawling** | **Yes (Automated JSON links)** |
+| **6. Automated Schema Inference** | **Yes (Types & nested objects)** |
+| **7. Ethical & Rate-Limited Default** | **Yes (robots.txt + 500ms delay)**|
+| **8. Credential Safety & Redaction** | **Strict (Argv prompt + DB redacted)** |
+| **9. Markdown & JSON Documentation** | **Yes (One-click MD & JSON)** |
+| **10. Zero Telemetry / Egress** | **Yes (100% private, zero egress)**|
 
 ---
 
